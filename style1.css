@@ -1,0 +1,109 @@
+.main1{
+	width: 150px;
+	height: 200px;
+	border: 2px solid black;
+
+	
+}
+.photo1{
+	box-shadow: 20px  20px  black;
+	width: 60px;
+	height: 60px;
+	padding-left: 20px;
+}
+.subcontent{
+	padding-top: 30px;
+	padding-left: 10px;
+}
+
+.main2{
+	width: 150px;
+	height: 200px;
+	border: 2px solid black;
+	
+}
+.photo2{
+	box-shadow: 20px  20px  black;
+	width: 60px;
+	height: 60px;
+	padding-left: 20px;
+}
+.subcontent1{
+	padding-top: 30px;
+	padding-left: 30px;
+}
+.main3{
+	width: 150px;
+	height: 200px;
+	border: 2px solid black;
+	
+}
+.photo3{
+	box-shadow: 20px  20px  black;
+	width: 60px;
+	height: 60px;
+	padding-left: 20px;
+}
+.subcontent2{
+	padding-top: 30px;
+	padding-left: 30px;
+}
+.main4{
+	width: 150px;
+	height: 200px;
+	border: 2px solid black;
+	
+}
+.photo4{
+	box-shadow: 20px  20px  black;
+	width: 60px;
+	height: 60px;
+	padding-left: 20px;
+}
+.subcontent3{
+	padding-top: 30px;
+	padding-left: 30px;
+}
+.veg1{
+	padding-left: 555px;
+}
+.main5{
+	width: 150px;
+	height: 200px;
+	border: 2px solid black;
+
+	
+}
+.photo5{
+	box-shadow: 20px  20px  black;
+	width: 60px;
+	height: 60px;
+	padding-left: 20px;
+}
+.subcontent4{
+	padding-top: 30px;
+	padding-left: 30px;
+}
+.timetable{
+	padding-top: 20px;
+}
+.home{
+	background-image: url(https://img.freepik.com/premium-vector/engraved-coffee-shop-related-objects-background_281653-1170.jpg);
+
+}
+.nav{
+	background-image: url(https://img.freepik.com/premium-vector/engraved-coffee-shop-related-objects-background_281653-1170.jpg);
+	opacity: 0.5;
+
+}
+.review1{
+	width: 120px;
+	height: 100px;
+}
+.review2{
+	width: 120px;
+	height: 100px;
+}
+.foot{
+	padding-top: 220px;
+}

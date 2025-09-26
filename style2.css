@@ -1,0 +1,37 @@
+.nav{
+	background-color: grey ;
+	border-radius: 30px;
+}
+.paragraph{
+	width: 100px;
+	height: 100px;
+
+}
+.quote{
+	background-color: greenyellow;
+	width: 300px;
+	height: 100px;
+	box-shadow: 20px 20px greenyellow;
+	
+}
+.quote1{
+	background-color: greenyellow;
+	width: 300px;
+	height: 100px;
+	box-shadow: 20px 20px greenyellow;
+}
+.book1{
+	text-align: center;
+	
+	border: 2px solid black;
+}
+.book2{
+	text-align: center;
+	width: 200px;
+	border: 2px solid black;
+}
+.book3{
+	text-align: center;
+	width: 200px;
+	border: 2px solid black;
+}
